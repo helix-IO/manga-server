@@ -10,6 +10,8 @@
 
 # Test binary, built with `go test -c`
 *.test
+*.cbz
+*.db
 
 # Code coverage profiles and other test artifacts
 *.out
@@ -32,3 +34,5 @@ go.work.sum
 # Editor/IDE
 # .idea/
 # .vscode/
+
+zipreader/testdata/
